@@ -1,0 +1,22 @@
+[project]
+name = "deep-learning-final"
+version = "0.1.0"
+description = "Notebook-based data exploration for the deep learning final project."
+requires-python = ">=3.13"
+dependencies = [
+    "anndata",
+    "lightning",
+    "matplotlib>=3.10.7",
+    "pandas",
+    "rpy2>=3.6.7",
+    "scikit-learn>=1.7.2",
+    "seaborn>=0.13.2",
+    "torch",
+    "scikit-learn>=1.8.0",
+    "torchviz>=0.0.3",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel",
+]
